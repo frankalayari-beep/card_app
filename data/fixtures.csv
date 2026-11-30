@@ -12,7 +12,6 @@ F1,29/11/2026,Auxerre,Marseille,,3.6,1.95
 F1,29/11/2026,Lyon,Monaco,,2.3,3.0
 F1,29/11/2026,Toulouse,Rennes,,2.55,2.6
 G1,29/11/2026,AEK,PAOK,,1.71,4.2
-G1,29/11/2026,AEK Athens,PAOK,,0,0
 G1,29/11/2026,Aris,Olympiakos,,4.33,1.76
 G1,29/11/2026,Atromitos,Panathinaikos,,7.5,1.37
 G1,29/11/2026,OFI Crete,Levadeiakos,,1.96,3.8
@@ -174,3 +173,38 @@ SP1,12/12/2026,Villarreal,Vallecano,,0,0
 T1,12/12/2026,Alanyaspor,Samsunspor,,0,0
 T1,12/12/2026,Erzurumspor,Kasimpasa,,0,0
 T1,12/12/2026,Eyupspor,Galatasaray,,0,0
+D1,13/12/2026,Hoffenheim,Bayern Munich,,0,0
+D1,13/12/2026,Mainz,Freiburg,,0,0
+D1,13/12/2026,Werder Bremen,Leverkusen,,0,0
+E0,13/12/2026,Arsenal,Bournemouth,,0,0
+E0,13/12/2026,Brighton,Everton,,0,0
+E0,13/12/2026,Coventry,Aston Villa,,0,0
+E0,13/12/2026,Crystal Palace,Man United,,0,0
+E0,13/12/2026,Sunderland,Nott'm Forest,,0,0
+F1,13/12/2026,Lorient,Lille,,0,0
+F1,13/12/2026,Lyon,Marseille,,0,0
+F1,13/12/2026,Rennes,Monaco,,0,0
+G1,13/12/2026,AEK Athens,Volos NFC,,0,0
+G1,13/12/2026,Atromitos,Olympiakos,,0,0
+G1,13/12/2026,PAOK,Panathinaikos,,0,0
+I1,13/12/2026,Inter,Torino,,0,0
+I1,13/12/2026,Lazio,Roma,,0,0
+I1,13/12/2026,Napoli,Milan,,0,0
+I1,13/12/2026,Parma,Fiorentina,,0,0
+N1,13/12/2026,AZ Alkmaar,Nijmegen,,0,0
+N1,13/12/2026,Ajax,Cambuur,,0,0
+N1,13/12/2026,Groningen,Feyenoord,,0,0
+N1,13/12/2026,PSV Eindhoven,Telstar,,0,0
+N1,13/12/2026,Willem II,Den Haag,,0,0
+P1,13/12/2026,Casa Pia,Nacional,,0,0
+P1,13/12/2026,Guimaraes,Alverca,,0,0
+P1,13/12/2026,Moreirense,Famalicao,,0,0
+P1,13/12/2026,Porto,Estrela,,0,0
+SP1,13/12/2026,Ath Madrid,Valencia,,0,0
+SP1,13/12/2026,Deportivo,Ath Bilbao,,0,0
+SP1,13/12/2026,Real Madrid,Osasuna,,0,0
+SP1,13/12/2026,Sociedad,Getafe,,0,0
+T1,13/12/2026,Fenerbahce,Trabzonspor,,0,0
+T1,13/12/2026,Goztep,Konyaspor,,0,0
+T1,13/12/2026,Kocaelispor,Genclerbirligi,,0,0
+T1,13/12/2026,Rizespor,Istanbul BB,,0,0
