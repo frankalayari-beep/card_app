@@ -25,7 +25,6 @@ P1,20/12/2026,Nacional,Moreirense,,2.6,2.75
 P1,20/12/2026,Santa Clara,Guimaraes,,2.35,2.87
 SP1,20/12/2026,Alaves,Elche,,1.8,4.5
 SP1,20/12/2026,Celta,Ath Madrid,,4.1,1.85
-SP1,20/12/2026,Deportivo,Real Madrid,,0,0
 SP1,20/12/2026,Getafe,Levante,,2.4,3.2
 SP1,20/12/2026,La Coruna,Real Madrid,,11.0,1.22
 SP1,20/12/2026,Vallecano,Malaga,,1.57,5.75
@@ -90,3 +89,21 @@ SP1,02/01/2027,Espanol,Barcelona,,0,0
 SP1,02/01/2027,Levante,Valencia,,0,0
 SP1,02/01/2027,Sociedad,Osasuna,,0,0
 SP1,02/01/2027,Vallecano,Ath Madrid,,0,0
+E0,03/01/2027,Chelsea,Newcastle,,0,0
+E0,03/01/2027,Man City,Tottenham,,0,0
+F1,03/01/2027,Le Mans,Lyon,,0,0
+F1,03/01/2027,Lens,Paris SG,,0,0
+F1,03/01/2027,Lille,Strasbourg,,0,0
+F1,03/01/2027,Paris FC,Le Havre,,0,0
+I1,03/01/2027,Bologna,Juventus,,0,0
+I1,03/01/2027,Como,Lecce,,0,0
+I1,03/01/2027,Inter,Sassuolo,,0,0
+I1,03/01/2027,Parma,Napoli,,0,0
+I1,03/01/2027,Udinese,Atalanta,,0,0
+P1,03/01/2027,Guimaraes,Rio Ave,,0,0
+P1,03/01/2027,Moreirense,Academico Viseu,,0,0
+SP1,03/01/2027,Celta,Deportivo,,0,0
+SP1,03/01/2027,Malaga,Elche,,0,0
+SP1,03/01/2027,Real Madrid,Getafe,,0,0
+SP1,03/01/2027,Santander,Ath Bilbao,,0,0
+SP1,03/01/2027,Villarreal,Sevilla,,0,0
