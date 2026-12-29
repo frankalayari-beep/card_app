@@ -1,8 +1,4 @@
 Div,Date,HomeTeam,AwayTeam,Referee,B365H,B365A
-E0,27/12/2026,Coventry,Chelsea,F Hallam,4.5,1.65
-E0,27/12/2026,Crystal Palace,Arsenal,P Tierney,7.0,1.44
-E0,27/12/2026,Man United,Nott'm Forest,A Madley,1.95,3.6
-P1,27/12/2026,Santa Clara,Estrela,,1.9,3.9
 P1,28/12/2026,Gil Vicente,Arouca,,2.0,3.6
 P1,28/12/2026,Maritimo,Sp Braga,,5.0,1.61
 P1,28/12/2026,Porto,Nacional,,1.08,19.0
@@ -130,3 +126,8 @@ SP1,10/01/2027,Ath Bilbao,Villarreal,,0,0
 SP1,10/01/2027,Espanol,Betis,,0,0
 SP1,10/01/2027,Osasuna,Barcelona,,0,0
 SP1,10/01/2027,Valencia,Malaga,,0,0
+I1,11/01/2027,Cagliari,Sassuolo,,0,0
+I1,11/01/2027,Udinese,Napoli,,0,0
+P1,11/01/2027,Estrela,Estoril,,0,0
+P1,11/01/2027,Famalicao,Guimaraes,,0,0
+SP1,11/01/2027,Sevilla,Celta,,0,0
